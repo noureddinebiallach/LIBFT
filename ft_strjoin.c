@@ -6,13 +6,13 @@
 /*   By: nbiallac <nbiallac@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/30 10:47:20 by nbiallac          #+#    #+#             */
-/*   Updated: 2026/10/30 13:36:09 by nbiallac         ###   ########.fr       */
+/*   Updated: 2026/11/19 22:26:48 by nbiallac         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-char	*ft_strcpy(char *strmax, char const *s2, int i)
+static char	*ft_strcpy(char *strmax, char const *s2, int i)
 {
 	int	j;
 

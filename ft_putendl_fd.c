@@ -6,7 +6,7 @@
 /*   By: nbiallac <nbiallac@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 19:26:27 by nbiallac          #+#    #+#             */
-/*   Updated: 2026/11/06 03:13:18 by nbiallac         ###   ########.fr       */
+/*   Updated: 2026/11/19 22:26:14 by nbiallac         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,13 +18,4 @@ void	ft_putendl_fd(char *s, int fd)
 		return ;
 	ft_putstr_fd(s, fd);
 	write(fd, "\n", 1);
-}
-
-#include <fcntl.h>
-
-int	main(void)
-{
-	char str[] = "hello";
-	int fd = open("test.txt", O_RDWR | O_CREAT, 0644);
-	ft_putendl_fd(str, fd);
 }

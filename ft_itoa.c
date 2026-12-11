@@ -6,18 +6,18 @@
 /*   By: nbiallac <nbiallac@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/31 18:09:54 by nbiallac          #+#    #+#             */
-/*   Updated: 2026/11/02 19:17:56 by nbiallac         ###   ########.fr       */
+/*   Updated: 2026/11/19 22:51:09 by nbiallac         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
-#include <stdlib.h>
+#include "libft.h"
 
-static char	*ssubf(unsigned int number, long cpyn, int n)
+static char	*ssubf(unsigned int number, long cpyn)
 {
 	char	*p;
+	int		n;
 
-	p = malloc(sizeof(char) * number + 1);
+	p = malloc(number + 1);
 	if (!p)
 		return (NULL);
 	p[number--] = '\0';
@@ -45,16 +45,20 @@ char	*ft_itoa(int n)
 	number = 0;
 	if (cpyn == 0)
 	{
-		str = "0";
+		str = malloc(sizeof(char) * 2);
+		if (!str)
+			return (NULL);
+		str[0] = '0';
+		str[1] = '\0';
 		return (str);
 	}
 	if (cpyn < 0)
 		number++;
 	while (cpyn != 0)
 	{
-		cpyn = cpyn / 10;
+		cpyn /= 10;
 		number++;
 	}
 	cpyn = n;
-	return (ssubf(number, cpyn, n));
+	return (ssubf(number, cpyn));
 }

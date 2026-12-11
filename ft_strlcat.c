@@ -6,13 +6,13 @@
 /*   By: nbiallac <nbiallac@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/25 18:53:49 by nbiallac          #+#    #+#             */
-/*   Updated: 2026/10/30 20:06:37 by nbiallac         ###   ########.fr       */
+/*   Updated: 2026/11/19 22:26:52 by nbiallac         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-size_t	dest_len(char *dest, size_t size)
+static size_t	dest_len(char *dest, size_t size)
 {
 	size_t	i;
 

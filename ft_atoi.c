@@ -6,7 +6,7 @@
 /*   By: nbiallac <nbiallac@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/28 00:08:23 by nbiallac          #+#    #+#             */
-/*   Updated: 2026/10/30 13:36:53 by nbiallac         ###   ########.fr       */
+/*   Updated: 2026/11/19 22:23:46 by nbiallac         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,8 +15,8 @@
 int	ft_atoi(const char *nptr)
 {
 	size_t	i;
-	size_t	sign;
-	size_t	result;
+	int		sign;
+	int		result;
 
 	sign = 1;
 	i = 0;

@@ -6,12 +6,11 @@
 /*   By: nbiallac <nbiallac@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 19:33:41 by nbiallac          #+#    #+#             */
-/*   Updated: 2026/11/06 03:15:21 by nbiallac         ###   ########.fr       */
+/*   Updated: 2026/11/19 22:26:19 by nbiallac         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <fcntl.h>
 
 void	ft_putnbr_fd(int n, int fd)
 {
@@ -33,11 +32,4 @@ void	ft_putnbr_fd(int n, int fd)
 	}
 	c = (n % 10) + 48;
 	write(fd, &c, 1);
-}
-
-int	main(void)
-{
-	int	i = -12345;
-	int	fd = open("test01.txt", O_RDWR | O_CREAT, 0644);
-	ft_putnbr_fd(i, fd);
 }

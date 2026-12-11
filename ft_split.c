@@ -6,7 +6,7 @@
 /*   By: nbiallac <nbiallac@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/30 17:21:13 by nbiallac          #+#    #+#             */
-/*   Updated: 2026/11/02 21:01:10 by nbiallac         ###   ########.fr       */
+/*   Updated: 2026/11/19 22:26:29 by nbiallac         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -50,7 +50,7 @@ static size_t	count_word(char const *s, char c)
 	{
 		while (s[i] && s[i] == c)
 			i++;
-		if (s[i] != c)
+		if (s[i] && s[i] != c)
 		{
 			n++;
 			while (s[i] != c && s[i])
@@ -76,6 +76,8 @@ char	**ft_split(char const *s, char c)
 	size_t	counter;
 	size_t	n;
 
+	if (!s)
+		return (NULL);
 	counter = 0;
 	n = 0;
 	strofarr = malloc(sizeof(char *) * (count_word(s, c) + 1));
@@ -85,12 +87,11 @@ char	**ft_split(char const *s, char c)
 	{
 		while (s[counter] && s[counter] == c)
 			counter++;
+		if (!s[counter])
+			break ;
 		strofarr[n] = malloc(sizeof(char) * (substr_len(s, counter, c) + 1));
 		if (!strofarr[n])
-		{
-			free_all(strofarr, n);
-			return (NULL);
-		}
+			return (free_all(strofarr, n), NULL);
 		substr_cpy(s, &counter, c, strofarr[n]);
 		n++;
 	}

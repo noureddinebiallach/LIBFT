@@ -6,7 +6,7 @@
 /*   By: nbiallac <nbiallac@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/27 16:11:28 by nbiallac          #+#    #+#             */
-/*   Updated: 2026/10/30 20:05:24 by nbiallac         ###   ########.fr       */
+/*   Updated: 2026/11/20 00:32:12 by nbiallac         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,10 +14,10 @@
 
 void	*ft_memchr(const void *s, int c, size_t n)
 {
-	size_t			i;
-	unsigned char	*str;
+	size_t					i;
+	const unsigned char		*str;
 
-	str = (unsigned char *)s;
+	str = s;
 	i = 0;
 	while (i != n)
 	{
